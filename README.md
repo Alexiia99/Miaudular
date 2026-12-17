@@ -2,7 +2,7 @@
 
 Diséñale a tu gato su propio rascador, en 3D y pieza a pieza. Cuando te guste, te llevas la lista de materiales y los pasos para montarlo de verdad.
 
-**[Probar Miaudular](https://TU-USUARIO.github.io/miaudular/)**
+**[Probar Miaudular](https://alexiia99.github.io/miaudular/)**
 
 ## Qué se puede hacer
 
