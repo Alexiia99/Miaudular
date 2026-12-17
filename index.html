@@ -43,7 +43,7 @@ footer{background:#1f1b1b;color:#fff;padding:48px 24px;position:relative;text-al
 @media (max-width:760px){.como{grid-template-columns:1fr;gap:26px}.paso{flex-direction:row;align-items:center}.paso>div:last-child{flex:1}
 .pola,.nota{flex:0 0 132px;width:132px;height:auto;margin:0}.pola{padding:6px 6px 3px;font-size:14px}.pola .dib{height:104px}
 .nota{padding:14px 8px 10px;font-size:13px;line-height:26px}.pola::before,.nota::before{width:54px;height:17px;margin-left:-27px}}
-.marco{position:relative;min-height:340px;background:transparent}.marco iframe{background:transparent}.marco iframe{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);border:0;opacity:0;transition:opacity .5s;color-scheme:normal}
+.marco{position:relative;min-height:340px;isolation:isolate}.marco iframe{background:transparent;mix-blend-mode:multiply}.marco iframe{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);border:0;opacity:0;transition:opacity .5s;color-scheme:normal}
 .marco.vivo iframe{opacity:1}.marco.vivo>svg{visibility:hidden}.marco .dedo{position:absolute;bottom:10px;left:0;right:0;text-align:center;font:400 18px 'Patrick Hand',cursive;color:#8a8180;pointer-events:none;display:none}.marco.vivo .dedo{display:block}
 @media (prefers-reduced-motion:reduce){.marco iframe{transition:none}}
 .segin{display:block!important;max-width:980px!important;margin:0 auto}
